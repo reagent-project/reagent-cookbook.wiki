@@ -1,5 +1,6 @@
 * [Dhruv Parthasarathy](http://dhruvp.github.io/)
 * [Dmitri Sotnikov (yogthos)](http://yogthos.net/)
+* [Jonas Enlund](http://jonase.github.io/nil-recur/index.html)
 * [Matt Greer](http://www.mattgreer.org/)
 * [Max Gonzih](http://blog.gonzih.me/)
 * [Michiel Borkent](http://blog.michielborkent.nl/)
