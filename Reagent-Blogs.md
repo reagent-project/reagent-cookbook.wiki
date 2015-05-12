@@ -2,3 +2,4 @@
 * [Dmitri Sotnikov (yogthos)](http://yogthos.net/)
 * [Matt Greer](http://www.mattgreer.org/)
 * [Max Gonzih](http://blog.gonzih.me/)
+* [Michiel Borkent](http://blog.michielborkent.nl/)
