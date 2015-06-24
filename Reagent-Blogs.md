@@ -1,3 +1,4 @@
+* [Carmen La](http://carmenla.me/blog/index.html)
 * [Dhruv Parthasarathy](http://dhruvp.github.io/)
 * [Dmitri Sotnikov (yogthos)](http://yogthos.net/)
 * [Jonas Enlund](http://jonase.github.io/nil-recur/index.html)
