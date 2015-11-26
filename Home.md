@@ -15,24 +15,30 @@
 * Demos
     * [ReagentNativeDemo](https://github.com/chendesheng/ReagentNativeDemo)
     * [cljs-atom-shell](https://github.com/Gonzih/cljs-atom-shell)
+    * [reagent-motion-demos](https://github.com/ducky427/reagent-motion-demos)
 * Games
     * [cljs-blackjack](https://github.com/jdeisenberg/cljs-blackjack)
+    * [cljs-react-native-tictactoe](https://github.com/mjmeintjes/cljs-react-native-tictactoe)
     * [reagent-breakout](https://github.com/city41/reagent-breakout)
     * [reagent-tic-tac-toe](https://github.com/gadfly361/reagent-tic-tac-toe)
     * [reagent-games](https://github.com/ejlo/reagent-games)
-* Phonecat
-    * [reagent-phonecat](https://github.com/vvvvalvalval/reagent-phonecat-tutorial)
-    * [angular-phonecat-re-frame](https://github.com/dhruvp/angular-phonecat-re-frame)
+    * [starcraft](https://github.com/edvorg/yet-another-craft)
 * REST API
     * [clojure-quotester](https://github.com/philjackson/clojure-quotester)
 * Todo App
-    * _[TodoMVC](https://github.com/tastejs/todomvc/tree/master/examples/reagent)_
+    * __[TodoMVC](https://github.com/tastejs/todomvc/tree/master/examples/reagent)__
+* Tutorial
+    * [reagent-tutorial](https://github.com/jonase/reagent-tutorial)
+    * [reagent-phonecat-tutorial](https://github.com/vvvvalvalval/reagent-phonecat-tutorial)
+    * [angular-phonecat-re-frame](https://github.com/dhruvp/angular-phonecat-re-frame)
 
 ## Libraries
 
 * [historian](https://github.com/reagent-project/historian)
 * [reagent-cookbook](https://github.com/reagent-project/reagent-cookbook)
 * [reagent-forms](https://github.com/reagent-project/reagent-forms)
+* [reanimated](https://github.com/timothypratley/reanimated)
+* [reforms](https://github.com/bilus/reforms)
 * [re-frame](https://github.com/Day8/re-frame)
 * [re-com](https://github.com/Day8/re-com)
 
@@ -44,3 +50,4 @@
     * [tenzing](https://github.com/martinklepsch/tenzing)
 * reagent + re-frame
     * __[re-frame-template](https://github.com/Day8/re-frame-template)__
+    * [re-natal](https://github.com/drapanjanas/re-natal)
