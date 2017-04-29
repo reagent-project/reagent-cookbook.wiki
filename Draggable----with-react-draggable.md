@@ -1,7 +1,7 @@
 Here's and example of how to pull in react components using cljsjs
 
 In this case, I wanted have a component I could drag around, but only on a 25 x 25 pixel grid
-  
+```
 (:require [reagent.core :as r]
    [cljsjs.react-draggable]
    [devcards.core :as dc :refer-macros [defcard-rg]])
@@ -23,3 +23,4 @@ In this case, I wanted have a component I could drag around, but only on a 25 x 
           [box]
           ])
 
+```
